@@ -4,5 +4,5 @@
 
 ---
 
-![翻译流程](https://github.com/dawn-teams/translate/blob/master/images/translation-flow.png)
+![翻译流程](https://img.alicdn.com/tfs/TB1ELfLtJcnBKNjSZR0XXcFqFXa-565-1024.png)
 
